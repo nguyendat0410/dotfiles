@@ -1,0 +1,13 @@
+[user]
+	name = datnguyen
+	email = nguyendat0410@gmail.com
+[includeIf "hasconfig:remote.*.url:*@github.com:**"]
+	path = .gitconfig-personal
+[includeIf "hasconfig:remote.*.url:https://gitlab.getfly.vn/**"]
+	path = .gitconfig-company
+[status]
+	showUntrackedFiles = all
+[push]
+	default = simple
+[pull]
+	rebase = false
